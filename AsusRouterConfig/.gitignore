@@ -1,0 +1,5 @@
+# Router backups and anything decoded from them hold passwords in clear text
+*.CFG
+*.cfg
+*_Decoded.txt
+decoded.txt
